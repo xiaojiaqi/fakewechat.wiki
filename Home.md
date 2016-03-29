@@ -8,7 +8,7 @@ Welcome to the fakewechat wiki!
 
 开发计划
 
-1. 简单的完整的 api trace 系统， 类似CAT 鹰眼的实现，只需要一个很简单的版本
+1. 简单的完整的 api trace 系统， 类似CAT 鹰眼的实现，只需要一个很简单的版本  40% done
 
 2. aws 上自动部署 测试的脚本
 
