@@ -12,7 +12,9 @@ Welcome to the fakewechat wiki!
 查询，存档，分析瓶颈。可以说是个CAT系统的简单模仿。
 
 
-2. aws 上自动部署 测试的脚本
+2. aws 上自动部署 测试的脚本。
+
+10% done
 
 3. 用户系统， 提供用户登录的认证
 
