@@ -16,6 +16,9 @@ Welcome to the fakewechat wiki!
 
 10% done
 
+
+[AWS测试文档](https://github.com/xiaojiaqi/fakewechat/wiki/Testing)
+
 3. 用户系统， 提供用户登录的认证
 
 4. 用户相互加好友
