@@ -17,7 +17,7 @@ Welcome to the fakewechat wiki!
 10% done
 
 
-[AWS测试文档](https://github.com/xiaojiaqi/fakewechat/wiki/Testing)
+[如何在AWS上进心100万用户压力测试](https://github.com/xiaojiaqi/fakewechat/wiki/Testing)
 
 3. 用户系统， 提供用户登录的认证
 
