@@ -12,10 +12,7 @@ Welcome to the fakewechat wiki!
 查询，存档，分析瓶颈。可以说是个CAT系统的简单模仿。
 
 
-2. aws 上自动部署 测试的脚本。
-
-10% done
-
+2. aws 上自动部署 测试的脚本。 done
 
 [如何在AWS上进心100万用户压力测试](https://github.com/xiaojiaqi/fakewechat/wiki/Stress-Testing-in-the-Cloud)
 
