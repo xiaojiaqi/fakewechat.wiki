@@ -380,8 +380,7 @@ $ ssh-keygen  -y  -f  xxx.pem   >xxx.pem.pub
 
 需要一个监控的服务，可以对测试的情况做及时的捕捉，掌握状态。已经提供了部分zabbix系统的脚本，但是完整实现还需一些代码，所以目前写了直接写屏软件，用它记录各个服务器压力测试的状态，类似股票市场的监控图。因为服务器的各个时间点状态，都有记录所以可以在后期做测试。
 它看上去是这样的
-<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/aws/aws12.png
-" width = "700" align=center />
+<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/aws/aws12.png" width = "700" align=center />
 #### 7.事后分析:
 
 已经有专门的脚本支持
@@ -449,11 +448,9 @@ SecureCRT的配置过程是这样的
 ### 系统部署
 
 1. 首先安装git工具
-<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/10.png
-" width = "700" align=center />
+<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/10.png" width = "700" align=center />
 2. 在当前目录创建 gopath/src/github.com, 进入$HOME/gopath/src/github.com/ 克隆整个项目
-<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/12.png
-" width = "700" align=center />
+<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/12.png" width = "700" align=center />
 3. 进入$HOME/gopath/src/github.com/fakewechat/package 运行install.sh 脚本,脚本主要做了几件事情 
   - 利用yum 安装了所需要的gcc 等工具
   - 下载golang 的安装包，解压，并设置环境
@@ -463,8 +460,7 @@ SecureCRT的配置过程是这样的
 4. 修改/etc/ansible/ansible.cfg 文件
 大概38行左右，去掉这个注释。 这样ansible连上新的主机，就不需要确认了。
 <p>
-<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/11.png
-" width = "700" align=center />
+<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/setup/11.png" width = "700" align=center />
 </p>
 5. 进入进入$HOME/gopath/src/github.com/fakewechat/bin 运行deploy.sh 脚本主要完成了下面的事情
   - 运行listcm.py 脚本，为每一台主机生成它们需要的配置文件和启动脚本，关闭脚本，数据载入脚本,结果校验脚本，收集脚本这样一些列的脚本。
@@ -491,8 +487,7 @@ SecureCRT的配置过程是这样的
 screen ansible all -f 40 -a "$HOME/bin/client.sh"
 使用screen 的原因是，我们可以将它切入后台。当我们和10.0.1.11 的网络断开的时候，不会意外打断我们的测试。 因为测试可能要运行几个小时。
 3. 观察状态变化。当所有的客户端显示完成的时候，表示成功。
-<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/aws/aws12.png
-" width = "700" align=center />
+<img src="https://raw.githubusercontent.com/xiaojiaqi/fakewechat/master/images/testing/aws/aws12.png" width = "700" align=center />
 4. 在10.0.1.11 运行 命令，这个命令会让每个主机，对完成的结果校验，并将结果写入文件
 运行以下命令启动校验结果
 screen ansible all  -a "$HOME/bin/checkdb.sh"
