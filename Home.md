@@ -14,7 +14,7 @@ Welcome to the fakewechat wiki!
 
 2. aws 上自动部署 测试的脚本。 done
 
-[如何在AWS上进心100万用户压力测试](https://github.com/xiaojiaqi/fakewechat/wiki/Stress-Testing-in-the-Cloud)
+[如何在AWS上进行100万用户压力测试](https://github.com/xiaojiaqi/fakewechat/wiki/Stress-Testing-in-the-Cloud)
 
 3. 用户系统， 提供用户登录的认证
 
